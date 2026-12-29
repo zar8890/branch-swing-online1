@@ -1,0 +1,18 @@
+BRANCH SWING ONLINE — DEPLOYMENT
+
+This project needs a running Node.js Web Service for multiplayer. Uploading the ZIP as a static Cloudflare Worker/site only publishes the web files; it does not start server.js.
+
+EASIEST ROUTE (Render):
+1. Sign in to GitHub and create a new repository named branch-swing-online.
+2. Upload the CONTENTS of this folder to the repository's top level. Make sure package.json, server.js, render.yaml, and the public folder are at the top level (not inside another nested branch-swing-online folder).
+3. Sign in to Render and choose New > Blueprint.
+4. Select the GitHub repository. Render reads render.yaml and creates the web service.
+5. Wait for deployment to finish. Open the service's .onrender.com URL.
+6. Test from two separate browsers/devices: one player creates a room; the other enters the same five-character code.
+7. Open that same HTTPS .onrender.com URL in Meta Quest Browser and press Enter VR.
+
+IMPORTANT:
+- Do not share account passwords or verification codes with anyone.
+- Render may ask you to sign in/authorize GitHub. The account owner must do that.
+- The free service may sleep when idle; the first visit can take a little while to wake.
+- The current README notes that real Quest and internet multiplayer have not yet been tested. Test with two browsers/devices before inviting everyone.

@@ -1,0 +1,9 @@
+{
+  "name": "branch-swing-online",
+  "version": "1.0.0",
+  "description": "VR bird game with private-code multiplayer",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/server.test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "8.18.0" }
+}
